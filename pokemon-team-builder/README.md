@@ -1,4 +1,4 @@
-# Pokémon Team Builder — Final MVP
+# Pokémon Team Builder
 
 A responsive React single-page application for exploring Pokémon, viewing their stats, and building multiple teams of up to six Pokémon. It uses PokéAPI for Pokémon data and Supabase Auth for account registration and JWT-based authentication.
 
